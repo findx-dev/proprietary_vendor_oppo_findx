@@ -9860,6 +9860,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libvidhance.so",
             ],
             shared_libs: [
+                "libcomparetf2_shim",
                 "libGLESv3",
                 "libEGL",
                 "libGLESv2",
