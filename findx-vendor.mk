@@ -14,6 +14,10 @@ PRODUCT_COPY_FILES += \
     vendor/oppo/findx/proprietary/odm/etc/acdbdata/Hdmi_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Hdmi_cal.acdb \
     vendor/oppo/findx/proprietary/odm/etc/acdbdata/Headset_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Headset_cal.acdb \
     vendor/oppo/findx/proprietary/odm/etc/acdbdata/Speaker_cal.acdb:$(TARGET_COPY_OUT_ODM)/etc/acdbdata/Speaker_cal.acdb \
+    vendor/oppo/findx/proprietary/odm/firmware/fastchg/17107/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/17107/charging_thermal_config_default.txt \
+    vendor/oppo/findx/proprietary/odm/firmware/fastchg/17107/oppo_vooc_fw.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/17107/oppo_vooc_fw.bin \
+    vendor/oppo/findx/proprietary/odm/firmware/fastchg/17127/charging_thermal_config_default.txt:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/17127/charging_thermal_config_default.txt \
+    vendor/oppo/findx/proprietary/odm/firmware/fastchg/17127/oplus_vooc_fw.bin:$(TARGET_COPY_OUT_ODM)/firmware/fastchg/17127/oplus_vooc_fw.bin \
     vendor/oppo/findx/proprietary/odm/firmware/tp/17107/FW_S6SY761_SAMSUNG.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/17107/FW_S6SY761_SAMSUNG.bin \
     vendor/oppo/findx/proprietary/odm/firmware/tp/17107/FW_S6SY761_SAMSUNG_FAE.bin:$(TARGET_COPY_OUT_ODM)/firmware/tp/17107/FW_S6SY761_SAMSUNG_FAE.bin \
     vendor/oppo/findx/proprietary/odm/firmware/tp/17107/LIMIT_S6SY761_SAMSUNG.img:$(TARGET_COPY_OUT_ODM)/firmware/tp/17107/LIMIT_S6SY761_SAMSUNG.img \
